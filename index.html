@@ -16,6 +16,13 @@
   <header>
     <p><strong>K. Patrick Konan</strong> — Full-Stack Web & Application Developer</p>
 	<!-- The navbar -->
+    <button class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false">
+      <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none">
+        <line x1="3" y1="12" x2="21" y2="12" class="line-middle"></line>
+        <line x1="3" y1="6" x2="21" y2="6" class="line-top"></line>
+        <line x1="3" y1="18" x2="21" y2="18" class="line-bottom"></line>
+      </svg>
+    </button>
     <nav aria-label="Main navigation"> 
       <ul>
         <li><a href="#home">Home</a></li>
@@ -242,77 +249,33 @@
         <li>Test workflows, containerize with Docker when needed, and deploy reliably.</li>
       </ol>
 
-      <p>Want a PDF version of my full CV? <a href="#contact">Request it through the contact form</a>.</p>
+      <p>Want a PDF version of my full CV? <a href="#contact">Get in touch</a>.</p>
     </section>
 
     <hr>
 
-    <!-- Contact Section (HTML Form) -->
+    <!-- Contact Section -->
     <section id="contact">
       <h2>Contact Me</h2>
-      <p>Have a project in mind, a collaboration idea, or a technical question? Send me a message below.</p>
+      <p>Have a project in mind or a technical question? The best way to reach me is directly on WhatsApp or send me mail.</p>
 
-      <form action="#contact" method="post">
-        <fieldset>
-          <legend>Your Details</legend>
-
-          <p>
-            <label for="full-name">Full Name:</label><br>
-            <input type="text" id="full-name" name="fullName" placeholder="e.g., Aya Kouamé" required>
-          </p>
-
-          <p>
-            <label for="email">Email Address:</label><br>
-            <input type="email" id="email" name="email" placeholder="you@example.com" required>
-          </p>
-
-          <p>
-            <label for="phone">Phone / WhatsApp (optional):</label><br>
-            <input type="tel" id="phone" name="phone" placeholder="+225 00 00 00 00 00">
-          </p>
-        </fieldset>
-
-        <br>
-
-        <fieldset>
-          <legend>Your Message</legend>
-
-          <p>
-            <label for="topic">Subject:</label><br>
-            <select id="topic" name="topic" required>
-              <option value="">-- Choose a subject --</option>
-              <option value="enterprise-app">Enterprise / Full-Stack Application</option>
-              <option value="website">Institutional or Corporate Website</option>
-              <option value="wordpress">WordPress Customization / Plugin</option>
-              <option value="cv-request">Request Full CV</option>
-              <option value="other">Other Inquiry</option>
-            </select>
-          </p>
-
-          <p>Preferred Contact Method:</p>
-          <p>
-            <input type="radio" id="method-email" name="contactMethod" value="email" checked>
-            <label for="method-email">Email</label>
-            <input type="radio" id="method-phone" name="contactMethod" value="phone">
-            <label for="method-phone">Phone / WhatsApp</label>
-          </p>
-
-          <p>
-            <label for="message">Message:</label><br>
-            <textarea id="message" name="message" rows="5" cols="50" placeholder="Tell me about your project or question..." required></textarea>
-          </p>
-
-          <p>
-            <input type="checkbox" id="consent" name="consent" required>
-            <label for="consent">I agree to be contacted regarding this inquiry.</label>
-          </p>
-        </fieldset>
-
-        <p>
-          <button type="submit">Send Message</button>
-          <button type="reset">Clear Form</button>
-        </p>
-      </form>
+      <div class="contact-card">
+        <p>I usually respond within a few hours.</p>
+        <div class="contact-buttons">
+          <a href="#" id="wa-link" target="_blank" rel="noopener noreferrer" class="btn-whatsapp">
+            <svg fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12.031 2C6.495 2 2 6.495 2 12.031c0 1.996.586 3.864 1.602 5.438L2 22l4.672-1.562a10.02 10.02 0 005.359 1.594c5.536 0 10.031-4.495 10.031-10.031S17.567 2 12.031 2zm5.748 14.162c-.244.685-1.22 1.258-1.748 1.334-.51.074-1.155.105-3.328-.804-2.613-1.094-4.298-3.76-4.428-3.935-.13-.175-1.054-1.405-1.054-2.68 0-1.275.666-1.904.903-2.164.237-.26.518-.325.69-.325.173 0 .346.002.497.01.16.008.375-.06.587.45.22.53.75 1.83.815 1.964.065.133.109.29.022.464-.087.174-.13.283-.26.435-.13.152-.274.34-.391.456-.13.13-.266.27-.114.53.152.26 0.677 1.116 1.455 1.808 1.002.892 1.846 1.168 2.106 1.298.26.13.412.109.564-.065.152-.174.65-0.76.824-1.02.174-.26.347-.217.586-.13.239.087 1.517.716 1.777.846.26.13.434.195.498.304.065.108.065.629-.179 1.314z" />
+            </svg>
+            Chat on WhatsApp
+          </a>
+          <a href="#" id="email-link" class="btn-email">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+            </svg>
+            Send Email
+          </a>
+        </div>
+      </div>
     </section>
 
   </main>
@@ -324,5 +287,6 @@
     <p> K. Patrick KONAN - Portfolio - Copyright © <time id="year" datetime="2026">2026</time> <a href="https://www.linkedin.com/in/k-patrick-konan" target="_blank" rel="noopener noreferrer">Linkedin Profile</a></p>
  </footer>
 
+  <script src="script.js"></script>
 </body>
 </html>

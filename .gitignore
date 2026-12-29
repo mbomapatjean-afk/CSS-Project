@@ -1,0 +1,14 @@
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# System files
+Thumbs.db
+.DS_Store
+
+# Temporary files
+*.log
+tmp/
+temp/
